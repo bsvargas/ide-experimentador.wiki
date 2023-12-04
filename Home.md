@@ -16,6 +16,8 @@ Dado que sou um usuario, quero poder configurar o ambiente para atrelar a um exp
 - **Scrum Master:** Arthur Souza Cordeiro
 - **Product Owner:** Bruno Vargas de Souza
 
+Zenhub: https://app.zenhub.com/workspaces/my-team-workspace-656288e52230b31ac4568749/board
+
 ## Features and Business Rules
 
 ### Visualizar todos os simuladores
